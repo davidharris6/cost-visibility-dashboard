@@ -8,7 +8,8 @@
 ![Time](https://img.shields.io/badge/Time-3%E2%80%934%20hours-lightgrey)
 
 
----
+## [🎬 Watch Me Build This Lab!](https://streamable.com/rhmcoo)
+
 
 ## Table of Contents
 
